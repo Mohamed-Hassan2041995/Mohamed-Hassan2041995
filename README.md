@@ -1,208 +1,75 @@
 <div align="center">
 
-# Mohamed Hassan
+# Hi, I'm Mohamed Hassan 👋
 
-### Front-End Team Lead | React Architect | SaaS Product Builder
+### Senior Front-End Engineer & Team Lead · React · TypeScript
 
 📍 Cairo, Egypt
 
-Building scalable web applications, enterprise systems, and SaaS platforms with a focus on performance, maintainability, and business impact.
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)](https://www.linkedin.com/in/mohamed-hassan-105778202)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-success?style=for-the-badge)](https://eng-mohamed-hassan-portfolio.netlify.app/)
-
-[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail)](mailto:mohammed.hassan41995@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-C6FF3A?style=for-the-badge&labelColor=0B0D14)](https://eng-mohamed-hassan-portfolio.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&labelColor=0B0D14)](https://www.linkedin.com/in/mohamed-hassan-105778202)
+[![Email](https://img.shields.io/badge/Email-Say%20hi-2EE6F6?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B0D14)](mailto:mohammed.hassan41995@gmail.com)
 
 </div>
 
 ---
 
-# About Me
+## About me
 
-I'm a Front-End Team Lead with 5+ years of experience building high-performance applications using React and TypeScript.
+Senior Front-End Engineer and Team Lead with **5+ years** of experience building scalable web applications with **React, TypeScript, and Next.js**.
 
-My work goes beyond building interfaces. I focus on designing scalable architectures, developing SaaS products, leading development teams, and transforming business requirements into maintainable software solutions.
+- 🧭 Leading the front-end team at **Informatique** and the rebuild of a legacy ASP.NET Web Forms **Student Information System** in React
+- 🎓 Delivered LMS, CRM, and e-assessment platforms serving **100,000+ students**, customized for **5+ universities**
+- 🚀 Founder of **[MoveXtra](https://movextra.vercel.app/)** — a multi-tenant fitness SaaS with advanced role-based access control
+- 📚 Front-End Instructor for 3 internal training batches (**30+ trainees**)
+- 🤖 Using AI-assisted development (Claude Code, Cursor) for reviews, refactoring, and system design
 
-Currently leading front-end initiatives, mentoring developers, and building products that serve thousands of users across multiple domains.
+## Career at Informatique
 
----
+| Role | Period |
+| --- | --- |
+| **Senior Front-End Engineer & Team Lead** | Jul 2025 — Present |
+| Front-End Developer | Jan 2024 — Jul 2025 |
+| Junior Front-End Developer | Jul 2021 — Jan 2024 |
 
-# Currently Building
+## Featured work
 
-🚀 **MoveXtra** — A complete fitness ecosystem designed to help gyms, trainers, clinics, and trainees manage operations through a scalable Multi-Tenant SaaS architecture.
+### 🏋️ [MoveXtra](https://movextra.vercel.app/) — Founder & Product Lead
+All-in-one multi-tenant SaaS for gyms, clinics, and independent trainers: workouts, nutrition, InBody, chat, billing, and analytics.
 
----
+- 30+ feature modules with a repository pattern that switches between mock and live .NET API data
+- RBAC with 7 role levels — Platform Owner, Super Admin, Gym Owner, Trainer, Sales, Doctor, Trainee
+- Real-time with SignalR, offline-capable PWA, passkey login (WebAuthn), Arabic/English RTL/LTR
+- 320+ test files (Vitest + React Testing Library) and Playwright E2E, with Husky pre-commit quality gates
 
-# Professional Highlights
+`React 19` `TypeScript` `Vite` `TanStack Query` `Zustand` `Zod` `MUI` `i18next` `SignalR` `Playwright`
 
-* Front-End Team Lead since 2021
-* 5+ years of professional experience
-* Architected Multi-Tenant SaaS Platforms
-* Built Enterprise CRM Solutions
-* Led migration from legacy systems to modern React architectures
-* Mentored 30+ Front-End Developers
-* Designed scalable UI architectures and reusable component systems
-* Founder & Product Lead of MoveXtra
+### 🎓 SIS-v3 — Student Information System *(Informatique, private)*
+Legacy ASP.NET Web Forms system rebuilt in React + TypeScript — 15+ modules including enrollment, grades, and analytics.
 
----
+### 📊 Informatique CRM *(private)*
+Campaign and event management with lead tracking, business workflows, and data-visualization dashboards.
 
-# Core Expertise
+### 📝 [Hireready](https://cv-build-er.netlify.app/)
+Free CV builder that recruiters and ATS can both read — live preview, real-text PDF export, Arabic & English, works offline.
 
-### Front-End Development
+## Tech stack
 
-* React.js
-* TypeScript
-* JavaScript (ES6+)
-* Next.js
-* Responsive Design
-* Accessibility
-* Performance Optimization
+- **Languages** — JavaScript (ES6+) · TypeScript · HTML5 · CSS3 · SASS
+- **React ecosystem** — React · Next.js · React Router · Redux Toolkit · Zustand · TanStack Query · Zod · Axios
+- **UI** — Material UI · Tailwind CSS · Styled Components · Emotion · Framer Motion
+- **Architecture** — Multi-tenant SaaS · RBAC · Component libraries · SignalR · PWA · WebAuthn · i18n (RTL/LTR)
+- **Testing & quality** — Vitest · React Testing Library · Playwright · ESLint · Prettier · Husky
+- **Tools** — Git · GitHub · GitLab · Azure DevOps · Vite · Webpack · Jira · Vercel
 
-### State Management
+## Currently exploring
 
-* Redux Toolkit
-* Zustand
-* Context API
-
-### Data & APIs
-
-* React Query
-* Axios
-* REST APIs
-
-### UI Engineering
-
-* Material UI (MUI)
-* Tailwind CSS
-* Bootstrap
-* SASS
-* Styled Components
-* Emotion
-
-### Development Tools
-
-* Git
-* GitHub
-* Azure DevOps
-* GitLab
-* Bitbucket
-* Jira
-* Agile / Scrum
+React Native · Expo · Mobile app architecture · System design
 
 ---
 
-# Featured Projects
+<div align="center">
 
-## 🏋️ MoveXtra
+*Most of my professional work lives in private client repositories — happy to walk through it in a conversation.*
 
-MoveXtra is a Multi-Tenant SaaS Ecosystem designed to digitize and automate operations for gyms, trainers, clinics, and fitness businesses.
-
-### Key Features
-
-* Multi-Tenant Architecture
-* Advanced Role-Based Access Control (RBAC)
-* Gym Management
-* Trainer Management
-* Workout Tracking
-* Nutrition Planning
-* Subscription Management
-* Financial Follow-Up
-* Analytics & Reporting
-
-### Tech Stack
-
-React • TypeScript • Redux Toolkit • React Query • Material UI
-
----
-
-## 🎓 SIS-v3
-
-Enterprise Student Information System.
-
-### Highlights
-
-* Enrollment Management
-* Academic Records
-* Grades Management
-* Reporting & Analytics
-* Large Scale Architecture
-* Advanced State Management
-
----
-
-## 📊 Informatique CRM
-
-Enterprise CRM platform for campaign and event management.
-
-### Features
-
-* Lead Tracking
-* Campaign Management
-* Dynamic Dashboards
-* Business Workflow Automation
-* Reporting & Insights
-
----
-
-# What I Focus On
-
-* Scalable Front-End Architectures
-* SaaS Product Development
-* Enterprise Applications
-* Design Systems
-* Performance Engineering
-* Clean Code & Maintainability
-* Developer Experience
-* Product Thinking
-
----
-
-# Current Focus
-
-* React Native
-* Expo
-* Mobile Application Architecture
-* Advanced System Design
-* Product Engineering
-
----
-
-# GitHub Philosophy
-
-I believe great software is built through:
-
-* Clean Architecture
-* Reusable Systems
-* Strong Collaboration
-* Continuous Learning
-* Business-Oriented Engineering
-
-My goal is not only to write code, but to build products that solve real-world problems and create measurable value.
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Mohamed-Hassan2041995&show_icons=true&theme=tokyonight" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohamed-Hassan2041995&layout=compact&theme=tokyonight" />
-</p>
-
----
-
-# Connect With Me
-
-📧 Email: [mohammed.hassan41995@gmail.com](mailto:mohammed.hassan41995@gmail.com)
-
-💼 LinkedIn: [Mohamed Hassan](https://www.linkedin.com/in/mohamed-hassan-105778202)
-
-🌐 Portfolio: [Portfolio Website](https://eng-mohamed-hassan-portfolio.netlify.app/)
-
-📍 Cairo, Egypt
-
----
-
-### "I don't just build interfaces. I build products, systems, and scalable solutions."
+</div>
